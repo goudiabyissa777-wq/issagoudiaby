@@ -33,7 +33,7 @@ st.markdown("""
 - **Levée topographique** : GPS, station total 
 - **Collecte de données** : Drone, QField 
 - **Gestion de bases de données géographiques**
-- **Bureautique** : Word, Excel, PowerPoint **
+- **Bureautique** : Word, Excel, PowerPoint 
 - **Télédétection et traitement d’images satellites**   
 """)
 
